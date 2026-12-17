@@ -10,6 +10,28 @@ This repository is intentionally a **foundation**, not a fake “finished antivi
 architecture, security boundaries, provider strategy, product scope, funding model and release path
 before a public beta is shipped.
 
+## Email security, privacy and productivity
+
+SiteWarden Mail is an open-source, local-first email security client in active alpha development. The project explores explainable phishing and sender-risk analysis, safer email viewing, privacy-preserving inbox workflows and reversible email automation for desktop users. Gmail, Microsoft 365 / Outlook and IMAP are target integrations, not production-ready providers.
+
+### What can I evaluate today?
+
+The alpha includes a desktop interface with synthetic demo messages, initial deterministic risk rules, a typed SafeDocument reconstruction path, basic URL normalization and a local read-only EML provider foundation in source. Evaluate the current build using the [Alpha user guide](docs/product/ALPHA_USER_GUIDE.md) and [implementation status](IMPLEMENTATION_STATUS.md). Do not connect sensitive production mailboxes.
+
+### Frequently asked questions
+
+**Is SiteWarden Mail a production phishing protection solution?** No. It is an open-source alpha; full provider support, hardened attachment scanning, signed installers and independent security auditing are not yet production-ready.
+
+**Does SiteWarden Mail send mailbox contents to the cloud?** Its architecture specifies local processing and no cloud upload of raw mailbox content by default. This is a design commitment, not an independently audited guarantee.
+
+**Who is it for?** The project targets privacy-conscious desktop email users, developers, security researchers and organizations interested in evaluating a local-first email security architecture.
+
+**How can organizations participate?** See [commercial options](COMMERCIAL.md) and [sponsorship](SPONSORING.md) for alpha-stage evaluation and co-development opportunities.
+
+### Kurzbeschreibung (Deutsch)
+
+SiteWarden Mail ist ein quelloffenes E-Mail-Sicherheitsprojekt in aktiver Alpha-Entwicklung. Im Mittelpunkt stehen lokale Verarbeitung, nachvollziehbare Risikosignale, sichere E-Mail-Ansichten und reversible Postfach-Automatisierung. Gmail, Outlook / Microsoft 365 und IMAP sind geplante Integrationen; die Anwendung ist noch kein produktionsreifer Phishing-Schutz.
+
 ## Product promise
 
 The application should combine four product classes that are usually separate:
